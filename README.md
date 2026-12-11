@@ -1,80 +1,51 @@
-### Hi there 👋
+### Hi, I'm Marcos 👋
 
-<!--
-**margual56/margual56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer from Spain. At work I write mostly Elixir, and on my own time it's usually Rust (with some Zig here and there, because I really like it). I mostly build things I want to use myself, and I prefer them to work locally.
 
-Here are some ideas to get you started:
+📫 margual56@gmail.com | 🏔️ I'm also on [Codeberg](https://codeberg.org/marcos56) | ⚡ Professional [productive procrastinator](https://www.urbandictionary.com/define.php?term=productive%20procrastination) 😇
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I'm working on now
 
-# Welcome to my GitHub page!
+| Project | What it does | Made with |
+|---|---|---|
+| [**Lumiraw**](https://github.com/margual56/lumiraw) | A RAW photo editor that works in the browser. Everything is processed locally, so your photos never get uploaded. There's a desktop version too. Try it at [lumiraw.app](https://lumiraw.app) | Rust, WASM, Tauri |
+| [**Sobre**](https://github.com/margual56/Sobre) | A simple email client for Linux. It stores your mail locally in an encrypted database, blocks anything sketchy in HTML emails, and checks that senders are who they say they are. | Rust |
+| [**papernews**](https://codeberg.org/marcos56/papernews) | Reads a bunch of RSS feeds, lets an LLM pick and summarize the important stories, and prints them as a newspaper-style PDF. It can also upload it to Google Drive for you. | Zig, LaTeX |
 
-<table>
-  <tbody>
-    <tr>
-      <td>🔭 I’m currently working on my final degree project: a <a href="https://turing.coldboard.net">Turing Machine emulator</a>!</td>
-      <td>💬 Ask me about anything 😄</td>
-    </tr>
-    <tr>
-      <td>🌱 I’m currently learning to manage my time</td>
-      <td>📫 How to reach me: margual56@gmail.com</td>
-    </tr>
-    <tr>
-      <td>👯 I’m looking to collaborate on an open-source project</td>
-      <td>⚡ Fun fact: I am a <a href="https://www.urbandictionary.com/define.php?term=productive%20procrastination">productive procrastinator</a> 😇</td>
-    </tr>
-  </tbody>
-</table>
+## ✅ Finished (but still working fine)
 
-<br/>
+| Project | What it does | Made with |
+|---|---|---|
+| [**Turing Machine**](https://github.com/turing-marcos/turing-machine) | Started as my final degree project and kept growing. It's a Turing machine simulator with its own language, and you can run it on desktop or in the browser at [turing-lab.org](https://turing-lab.org) | Rust, WASM |
+| [**radio-cli**](https://github.com/margual56/radio-cli) | Listen to radio stations from your terminal. It uses mpv under the hood, so it can play YouTube audio too. | Rust |
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=margual56&show_icons=true&theme=dracula" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=margual56&layout=compact&theme=dracula&langs_count=8" />
-</a>
+<details>
+<summary><b>Smaller stuff</b></summary>
 
+* [adf-cli](https://github.com/margual56/adf-cli): manage Azure Data Factory from the command line (Go)
+* [update-cloudflare](https://github.com/margual56/update-cloudflare): updates your Cloudflare DNS records when your public IP changes (Rust)
+* [twingate-status](https://codeberg.org/marcos56/twingate-status): a tray icon that shows your Twingate connection and lets you turn it on and off (Zig)
+* [krunner_brandit](https://github.com/margual56/krunner_brandit): KRunner plugin for Plasma 6 to copy text snippets to the clipboard (Python)
+* [subnets](https://github.com/margual56/subnets): IPv4 subnet calculator for the terminal (Rust)
+* [connect4](https://github.com/margual56/connect4): Connect 4 in the terminal, with online multiplayer (Rust)
+* Some old graphics projects in Java/Processing: [RayMarching](https://github.com/margual56/RayMarching), [Raycasting](https://github.com/margual56/Raycasting) and [CausticReflections](https://github.com/margual56/CausticReflections)
 
-## My contributions in FOSS
+</details>
 
-* Creator and maintainer of [slimbookservice-bin](https://aur.archlinux.org/packages/slimbookservice-bin) in the AUR
-* Creator of [Simple Templates](https://github.com/simple-templates), where you can find starting templates for many types of projects
-* Added Spanish Layout to [Simple Keyboard](https://github.com/SimpleMobileTools/Simple-Keyboard/) &rarr; [PR #33](https://github.com/SimpleMobileTools/Simple-Keyboard/pull/33)
-* Fixed [ani-cli](https://github.com/pystardust/ani-cli)'s download &rarr; [PR #494](https://github.com/pystardust/ani-cli/pull/494)
-* Added `depends` and `optdepends` options to [cargo-aur](https://github.com/fosskers/cargo-aur/) &rarr; [PR #11](https://github.com/fosskers/cargo-aur/pull/11)
-* Fixed a JS event bug on [react-click-to-edit](https://github.com/chungchiehlun/react-click-to-edit) &rarr; [PR #14](https://github.com/chungchiehlun/react-click-to-edit/pull/14)
-* Spotted typescript bug in [Split](https://github.com/nathancahill/split) &rarr; [Issue #686](https://github.com/nathancahill/split/issues/686)
-* [PygObject documentation](https://github.com/pygobject/pgi-docgen) clarification &rarr; [Issue #205](https://github.com/pygobject/pgi-docgen/issues/205)
+## 🤝 Open source contributions
 
-I'm always on the lookout for more interesting contributions!
+* [Zig](https://github.com/ziglang/zig): added docs for `std.crypto.aes_gcm.AesGcm.encrypt` ([#24427](https://github.com/ziglang/zig/pull/24427))
+* [COSMIC Edit](https://github.com/pop-os/cosmic-edit): Spanish translation ([#24](https://github.com/pop-os/cosmic-edit/pull/24))
+* [Simple Keyboard](https://github.com/SimpleMobileTools/Simple-Keyboard): Spanish QWERTY layout ([#33](https://github.com/SimpleMobileTools/Simple-Keyboard/pull/33))
+* [ani-cli](https://github.com/pystardust/ani-cli): fixed downloads ([#494](https://github.com/pystardust/ani-cli/pull/494))
+* [Apex Legends API (Rust)](https://github.com/KasprDev/Apex-Legends-API-Rust): retry when rate limited, plus a fix for season 14 ([#2](https://github.com/KasprDev/Apex-Legends-API-Rust/pull/2), [#4](https://github.com/KasprDev/Apex-Legends-API-Rust/pull/4))
+* Packaged [slimbookservice-bin](https://aur.archlinux.org/packages/slimbookservice-bin) for the AUR
 
-## Projects worth checking out
-  * [Turing Machine 2.0](https://github.com/margual56/turing-machine-2.0)
-     * A next-gen version of the original Turing machine.
-     * Made completely in Rust, which means it is cross-platform, performant and memory-safe!
-     * A web version is available [here](https://turing.coldboard.net) 
-  * [Radio CLI](https://github.com/margual56/radio-cli):
-     * A customizable Radio for your console made in Rust that uses mpv to play radios all around the world.
-     * It can even play youtube videos and just download the audio (thanks to mpv)!
-  * [Tic Tac Toe](https://github.com/margual56/tic-tac-toe):
-     * A Rusty multiplayer implementation of the Tic Tac Toe game.
-     * It compiles to a single binary that contains a server and a client.
-     * Two players can join over internet and play any size of board!
-  * [Turing machine](https://github.com/margual56/TuringMachine):
-     * A programmable, simplified, ideal [Turing Machine](https://en.wikipedia.org/wiki/Turing_machine) made in Java using [Processing](https://processing.org/)'s core utils
-     * You can give it a program (following the syntax from [the examples](https://github.com/margual56/TuringMachine/blob/cafda932f13996d2a9adf20c2c7b9f5d74e655d5/Examples/Example1.tm)) and it will run it as if it had infinite memory on the tape.
-     * Its interpreter supports Syntax and Runtime Errors
-     * Add the [VsCode](https://marketplace.visualstudio.com/items?itemName=MarcosGutirrezAlonso.turing-machine) or the [Code-OSS](https://open-vsx.org/extension/MarcosGutirrezAlonso/turing-machine) extensions to enable syntax highlighting of the code and more.
-  * [Markdown renderer](https://github.com/margual56/Markdown-CLI):
-      * It is incomplete, but it mostly works for 90% of the simpler markdown syntax
-      * Lets you convert a simple markdown file into an HTML file, with the option to embed a stylesheet other than the default
+## 📻 Before you go
 
+Put some music on while you look around (you'll need [mpv](https://mpv.io)):
+
+```sh
+cargo install --git https://github.com/margual56/radio-cli
+radio-cli
+```
